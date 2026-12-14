@@ -1,0 +1,76 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+@font-face{
+    font-family:'cursed timer';
+    src:url('./CursedTimerUlil-Aznm.ttf') format('truetype');
+    font-weight:400;
+
+}
+.card-container{
+    width:100%;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(45deg, #fafafa,#707070, #fafafa);
+}
+.score-card{
+    max-width:440px;
+    min-width:360px;
+    width:40%;
+    height:max-content;
+    border:1px solid black;
+    border-radius:8px;
+    padding:30px 60px;
+    display:flex;
+    justify-content:space-between;
+    background-color:#1B244A;
+    gap:32px;
+    box-shadow:2px 2px 3px 0px #ffffff, -2px -2px 3px 0px #ffffff;
+}
+.card{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:16px;
+}
+.card h2{
+    color:#EEEEEE;
+    font-size:32px;
+    line-height:35px;
+    letter-spacing:0px;
+    text-transform:uppercase;
+    font-family:Verdana, Geneva, Tahoma, sans-serif
+}
+.score{
+    width:120px;
+    height:120px;
+    border-radius:5px;
+    background-color:#080001;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#F94F6D;
+    font-size:48px;
+    font-family:"cursed timer";
+}
+.score-buttons{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    color:#9AABD8;
+    font-family:"cursed timer";
+}
+.score-button{
+    cursor:pointer;
+    font-size:14px;
+    padding:8px;
+    border:1px solid #9AABD8;
+    border-radius:4px;
+    vertical-align:middle;
+}
